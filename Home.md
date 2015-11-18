@@ -1,5 +1,5 @@
-** Roadmap
+# Roadmap
 
-[ ] Log in user
+- [ ] Log in user
 
-[ ] Get Tweets request
+- [ ] Get Tweets request
